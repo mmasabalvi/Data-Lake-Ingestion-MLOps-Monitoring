@@ -1,0 +1,4 @@
+{
+  "response_delay_seconds_threshold": 1.0,
+  "max_datalake_failures_for_alert": 1
+}

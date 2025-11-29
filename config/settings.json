@@ -1,0 +1,6 @@
+{
+  "datalake_url": "http://149.40.228.124:6500/records",
+  "request_timeout_seconds": 5,
+  "raw_data_path": "data_ingestion/data/raw_records.csv",
+  "schema_state_path": "data_ingestion/data/schema_state.json"
+}
