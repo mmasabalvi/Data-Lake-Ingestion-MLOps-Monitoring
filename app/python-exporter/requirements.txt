@@ -1,1 +1,8 @@
-prometheus_client
+fastapi
+uvicorn[standard]
+numpy
+scikit-learn
+joblib
+prometheus-client
+requests
+pydantic
